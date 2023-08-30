@@ -43,7 +43,7 @@ In the COCO format, annotations are stored in a JSON file, which contains inform
 
 [COCO format , what and how](https://medium.com/@manuktiwary/coco-format-what-and-how-5c7d22cf5301)
 
-_Now let's have a look at the COCO file format:_
+**_Now let's have a look at the COCO file format:_**
 
 To create a new object detection dataset, using the COCO file format can be effective for its simplicity and extensive usage. 
 
