@@ -130,3 +130,7 @@ The specimen illustration dataset consists of species name, decsription and mult
 1. Rich Annotations: COCO allows for detailed annotations including bounding boxes, segmentation masks, and captions. The caption field could be used to store the descriptions associated with the images to store textual information. 
 
 2. COCO's annotation can be extended or cuatomised to include additional attributees such as text labels.
+
+3. "The COCO-Text dataset is a dataset for text detection and recognition consisting of non-text images, legible images and illegible text images."
+
+[https://arxiv.org/pdf/1601.07140.pdf]
