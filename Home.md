@@ -125,3 +125,7 @@ Challenge:
 
 ### Which one is better for specimens2illustrations dataset:
 
+The specimen illustration dataset consists of species name, decsription and multi-figure illustration images. Considering the strengths and challenges of both COCO and YOLO file formats, COCO file format could be a better choice because of the following reasons:
+
+1. 
+
