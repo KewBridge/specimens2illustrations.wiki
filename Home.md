@@ -127,5 +127,6 @@ Challenge:
 
 The specimen illustration dataset consists of species name, decsription and multi-figure illustration images. Considering the strengths and challenges of both COCO and YOLO file formats, COCO file format could be a better choice because of the following reasons:
 
-1. 
+1. Rich Annotations: COCO allows for detailed annotations including bounding boxes, segmentation masks, and captions. The caption field could be used to store the descriptions associated with the images to store textual information. 
 
+2. COCO's annotation can be extended or cuatomised to include additional attributees such as text labels.
