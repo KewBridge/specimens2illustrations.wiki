@@ -3,7 +3,7 @@
 ### Specimens2illustrations dataset : 
 "The Herbarium at the Royal Botanic Gardens Kew houses approximately seven million plant specimens, collected from all around the world. Specimens are either pressed and dried or preserved in spirit. Kew is committed to making this important collection more accessible to botanists and others, wherever they may be, for use in their own projects: particularly in biodiversity, conservation, sustainable development and systematics. To this end Kew is building an electronic Herbarium Catalogue containing images of the specimens and information taken from their collection labels. Specimens represented in Kew’s digital collections have been collected over a period spanning three centuries, with examples dating back to the beginning of the 18th century. These include over 300,000 putative type and historically important specimens collected by plant hunters, explorers and scientists of great renown including Charles Darwin, Joseph Dalton Hooker and Nathaniel Wallich, to name just a few."
 
-[Royal Botanic Gardens, Kew - Herbarium Specimens](https://www.gbif.org/dataset/cd6e21c8-9e8a-493a-8a76-fbf7862069e5#description)]
+[Royal Botanic Gardens, Kew - Herbarium Specimens](https://www.gbif.org/dataset/cd6e21c8-9e8a-493a-8a76-fbf7862069e5#description)
 
 **The specimens2illustrations dataset contains digitised collection of specimens from the Herbarium at the Royal Botanic Gardens, Kew in the form of images.**
 
@@ -41,7 +41,7 @@ In the COCO format, annotations are stored in a JSON file, which contains inform
 “num_keypoints”: The number of keypoints in the “keypoints” field (optional).
 “attributes”: A dictionary of attributes for the annotated object (optional)." 
 
-[https://medium.com/@manuktiwary/coco-format-what-and-how-5c7d22cf5301]
+[COCO format , what and how](https://medium.com/@manuktiwary/coco-format-what-and-how-5c7d22cf5301)
 
 _Now let's have a look at the COCO file format:_
 
@@ -64,7 +64,8 @@ The folder structure of a COCO dataset looks like this:
 
     labels.json``"
 
-[https://towardsdatascience.com/how-to-work-with-object-detection-datasets-in-coco-format-9bf4fb5848a4]
+
+[How to work with object detection datasets in COCO format](https://towardsdatascience.com/how-to-work-with-object-detection-datasets-in-coco-format-9bf4fb5848a4))
 
 _Strengths:_ 
 1) COCO is a proven standard for storing and sharing datasets with annotated images supporting category labeling, segmentation masks and bounding box annotations.
@@ -75,7 +76,7 @@ _Strengths:_
           
 4) COCO offers a strong community and variety of tools and libraries available for working with COCO formatted datasets.
 
-[https://cocodataset.org/#home]
+[COCO](https://cocodataset.org/#home)
 
 Challenges:
 
@@ -87,7 +88,7 @@ Challenges:
 
 "YOLO: In YOLO labeling format, a .txt file with the same name is created for each image file in the same directory. Each .txt file contains the annotations for the corresponding image file, that is object class, object coordinates, height and width."
 
-[https://towardsdatascience.com/image-data-labelling-and-annotation-everything-you-need-to-know-86ede6c684b1#:~:text=YOLO%3A%20In%20YOLO%20labeling%20format%2C%20a,class%2C%20object%20coordinates%2C%20height%20and%20width.&text=YOLO%3A%20In%20YOLO%20labeling,coordinates%2C%20height%20and%20width.&text=YOLO%20labeling%20format%2C%20a,class%2C%20object%20coordinates%2C%20height]
+[Image Data Labelling and Annotation — Everything you need to know](https://towardsdatascience.com/image-data-labelling-and-annotation-everything-you-need-to-know-86ede6c684b1#:~:text=YOLO%3A%20In%20YOLO%20labeling%20format%2C%20a,class%2C%20object%20coordinates%2C%20height%20and%20width.&text=YOLO%3A%20In%20YOLO%20labeling,coordinates%2C%20height%20and%20width.&text=YOLO%20labeling%20format%2C%20a,class%2C%20object%20coordinates%2C%20height)
 
 "Both image files in the images folder and its relative text file in the labels folder must have the same filename.
 
@@ -109,7 +110,7 @@ Each text file must fulfill all the properties of the YOLO format text file whic
 
 3. (x, y) should be the mid-points of a box."
 
-[https://medium.com/red-buffer/converting-a-custom-dataset-from-coco-format-to-yolo-format-6d98a4fd43fc]
+[Converting a custom dataset from COCO format to YOLO format](https://medium.com/red-buffer/converting-a-custom-dataset-from-coco-format-to-yolo-format-6d98a4fd43fc)
 
 Strengths:
 
@@ -133,4 +134,4 @@ The specimen illustration dataset consists of species name, decsription and mult
 
 3. "The COCO-Text dataset is a dataset for text detection and recognition consisting of non-text images, legible images and illegible text images."
 
-[https://paperswithcode.com/dataset/coco-text#:~:text=The%20COCO-Text%20dataset%20is%20a%20dataset%20for%20text,images%2C%20legible%20text%20images%20and%20illegible%20text%20images.]
+[COCO-Text](https://paperswithcode.com/dataset/coco-text#:~:text=The%20COCO-Text%20dataset%20is%20a%20dataset%20for%20text,images%2C%20legible%20text%20images%20and%20illegible%20text%20images.)
