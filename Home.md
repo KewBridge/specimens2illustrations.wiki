@@ -133,4 +133,4 @@ The specimen illustration dataset consists of species name, decsription and mult
 
 3. "The COCO-Text dataset is a dataset for text detection and recognition consisting of non-text images, legible images and illegible text images."
 
-[https://arxiv.org/pdf/1601.07140.pdf]
+[https://paperswithcode.com/dataset/coco-text#:~:text=The%20COCO-Text%20dataset%20is%20a%20dataset%20for%20text,images%2C%20legible%20text%20images%20and%20illegible%20text%20images.]
